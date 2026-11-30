@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Collection — 50 e-commerce landing pages</title>
+<meta name="description" content="Fifty independent e-commerce landing pages, each with its own brand, layout, palette and type system.">
+<meta name="theme-color" content="#0F2B25">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#EFE9DC;color:#14130F;font-family:'Space Grotesk',system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+input{font:inherit}
+::selection{background:#2E5C4C;color:#EFE9DC}
+:focus-visible{outline:2px solid #2E5C4C;outline-offset:3px}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(1440px,calc(100% - 56px));margin-inline:auto}
+.sr{position:absolute;left:-9999px}
+/* masthead */
+.mast{background:#0F2B25;color:#E9E2D2;position:relative;overflow:hidden}
+.mast::after{content:"";position:absolute;inset:0;background:radial-gradient(900px 420px at 88% -10%,rgba(217,154,79,.28),transparent 62%);pointer-events:none}
+.top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:22px;border-bottom:1px solid rgba(233,226,210,.16);position:relative;z-index:2}
+.logo{font-family:'Bodoni Moda',serif;font-size:25px;letter-spacing:-.01em;display:flex;align-items:center;gap:11px}
+.logo .mk{width:30px;height:30px;border:1px solid rgba(233,226,210,.6);border-radius:50%;display:grid;place-items:center;font-size:13px;font-family:'Space Grotesk';letter-spacing:0}
+.top .meta{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(233,226,210,.65);display:flex;gap:26px}
+.mast-in{padding-block:clamp(44px,7vw,92px) clamp(34px,5vw,64px);position:relative;z-index:1}
+.eyebrow{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#D99A4F;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.mast h1{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(46px,8.2vw,128px);line-height:.9;letter-spacing:-.03em;margin-top:22px;max-width:15ch;padding-bottom:.06em}
+.mast h1 em{font-style:italic;color:#D99A4F}
+.mast-bottom{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end;margin-top:clamp(28px,4vw,50px)}
+.mast-bottom p{max-width:52ch;color:rgba(233,226,210,.74);font-size:15px}
+.stats{display:flex;gap:clamp(24px,4vw,56px);justify-content:flex-end}
+.stats div b{display:block;font-family:'Bodoni Moda',serif;font-size:clamp(28px,3.4vw,44px);line-height:1;color:#E9E2D2}
+.stats div small{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(233,226,210,.55)}
+/* showreel strip */
+.reel{display:grid;grid-template-columns:repeat(6,1fr);gap:2px;background:#0F2B25;position:relative;z-index:2}
+.reel img{width:100%;height:clamp(90px,11vw,150px);object-fit:cover;filter:saturate(.85);transition:filter .5s,transform .8s}
+.reel a{overflow:hidden}
+.reel a:hover img{filter:saturate(1.1);transform:scale(1.06)}
+/* toolbar */
+.toolbar{position:sticky;top:0;z-index:40;background:rgba(239,233,220,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(20,19,15,.16)}
+.tool-in{display:flex;align-items:center;gap:18px;padding-block:14px;justify-content:space-between;flex-wrap:wrap}
+.filters{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;max-width:100%;padding:2px}
+.filters::-webkit-scrollbar{display:none}
+.chip{border:1px solid rgba(20,19,15,.22);padding:7px 13px;border-radius:99px;font-size:11.5px;letter-spacing:.04em;white-space:nowrap;transition:.25s;display:flex;align-items:center;gap:6px}
+.chip span{opacity:.5;font-size:10px}
+.chip:hover{background:rgba(20,19,15,.06)}
+.chip.on{background:#14261F;color:#EFE9DC;border-color:#14261F}
+.search{display:flex;align-items:center;gap:9px;border-bottom:1px solid rgba(20,19,15,.35);padding:6px 2px;min-width:210px}
+.search svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;flex:none}
+.search input{background:none;border:0;outline:none;font-size:13px;width:100%;min-width:0}
+.search input::placeholder{color:rgba(20,19,15,.45)}
+.view{display:flex;gap:2px;border:1px solid rgba(20,19,15,.18);border-radius:99px;padding:3px}
+.view button{width:30px;height:27px;display:grid;place-items:center;border-radius:99px;transition:.2s}
+.view button.on{background:#14261F;color:#EFE9DC}
+.view svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.6}
+/* grid */
+.collection{padding-block:clamp(26px,3vw,42px) clamp(50px,7vw,90px)}
+.count{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#5C5A4E;margin-bottom:22px;flex-wrap:wrap}
+.count b{color:#14130F;font-weight:600;letter-spacing:.1em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,44px) clamp(18px,2.4vw,32px)}
+.card{min-width:0;animation:cardin .5s both}
+@keyframes cardin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.card-media{position:relative;display:block;aspect-ratio:4/3.15;overflow:hidden;background:var(--s);border-radius:2px}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1),filter .5s;filter:saturate(.92)}
+.card:hover .card-media img{transform:scale(1.05);filter:saturate(1.05)}
+.card-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(12,14,12,.42));opacity:0;transition:.4s}
+.card:hover .card-media::after{opacity:1}
+.card-no{position:absolute;top:12px;left:12px;background:#EFE9DC;color:#14130F;font-size:10px;letter-spacing:.1em;padding:4px 8px;border-radius:2px;font-variant-numeric:tabular-nums;z-index:2}
+.card-open{position:absolute;left:12px;right:12px;bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--b,#EFE9DC);color:var(--k,#14130F);padding:10px 14px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;transform:translateY(12px);opacity:0;transition:.35s;z-index:2}
+.card:hover .card-open,.card:focus-within .card-open{transform:none;opacity:1}
+.card-open svg{width:14px;height:14px}
+.card-body{padding-top:13px}
+.card-meta{display:flex;align-items:center;gap:7px;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#5C5A4E}
+.card-meta .dot{width:3px;height:3px;border-radius:50%;background:var(--a);flex:none}
+.card h2{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(21px,2.1vw,28px);letter-spacing:-.01em;line-height:1.1;margin-top:7px}
+.card h2 a{position:relative}
+.card h2 a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.card:hover h2 a::after{transform:scaleX(1)}
+.card p{font-size:12.5px;color:#55534A;margin-top:6px;max-width:42ch;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card-foot{display:flex;align-items:center;gap:10px;margin-top:11px;padding-top:9px;border-top:1px solid rgba(20,19,15,.12);font-size:9.5px;letter-spacing:.06em;color:#6A6759;flex-wrap:wrap}
+.pal{display:flex;gap:3px;flex:none}
+.pal i{width:9px;height:9px;border-radius:50%;display:block;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+.type{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:19ch}
+.layout{margin-left:auto;text-transform:uppercase;letter-spacing:.12em;font-size:8.5px;border:1px solid rgba(20,19,15,.18);padding:2px 6px;border-radius:2px}
+/* list mode */
+.grid.list{grid-template-columns:1fr;gap:0;border-top:1px solid rgba(20,19,15,.15)}
+.grid.list .card{display:grid;grid-template-columns:150px 1fr auto;gap:20px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(20,19,15,.12)}
+.grid.list .card-media{aspect-ratio:16/10;border-radius:2px}
+.grid.list .card-no{display:none}
+.grid.list .card-open{display:none}
+.grid.list .card-body{padding:0;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.grid.list .card-body p{display:none}
+.grid.list .card-meta{order:3}
+.grid.list h2{font-size:22px;margin:0;min-width:230px}
+.grid.list .card-foot{margin:0;border:0;padding:0;margin-left:auto;flex-wrap:nowrap}
+.grid.list .card-foot .type{display:none}
+.empty{padding:60px 0;text-align:center;display:none}
+.empty.show{display:block}
+.empty b{font-family:'Bodoni Moda',serif;font-size:28px;font-weight:400;display:block;margin-bottom:6px}
+.empty p{color:#5C5A4E;font-size:14px}
+.note{margin-top:44px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(20,19,15,.16);padding-top:18px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#6A6759}
+/* footer */
+footer{background:#0F2B25;color:#E9E2D2;padding-block:clamp(40px,5vw,64px) 22px;position:relative;overflow:hidden}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:clamp(24px,4vw,60px);position:relative;z-index:1}
+footer h4{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(233,226,210,.5);margin-bottom:12px;font-weight:500}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+footer a{font-size:13px;color:rgba(233,226,210,.8);transition:color .25s}
+footer a:hover{color:#D99A4F}
+footer p{color:rgba(233,226,210,.65);font-size:13px;max-width:38ch;margin-top:12px}
+.foot-word{font-family:'Bodoni Moda',serif;font-size:clamp(54px,15.6vw,230px);line-height:.78;letter-spacing:-.04em;color:rgba(233,226,210,.07);white-space:nowrap;margin-top:clamp(24px,4vw,44px);position:relative;z-index:0}
+.foot-bot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-top:1px solid rgba(233,226,210,.14);padding-top:16px;margin-top:22px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(233,226,210,.45)}
+@media(max-width:1100px){
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .reel{grid-template-columns:repeat(4,1fr)}
+ .reel a:nth-child(n+5){display:none}
+}
+@media(max-width:820px){
+ .wrap{width:calc(100% - 30px)}
+ .mast-bottom{grid-template-columns:1fr;gap:26px}
+ .stats{justify-content:flex-start}
+ .foot-grid{grid-template-columns:1fr 1fr}
+ .foot-grid>div:first-child{grid-column:1/-1}
+ .top .meta{display:none}
+ .grid.list .card{grid-template-columns:90px 1fr}
+ .grid.list .card-foot{display:none}
+ .grid.list h2{min-width:0;font-size:19px}
+ .grid.list .card-body{display:block}
+ .grid.list .card-meta{order:0;margin-top:6px}
+}
+@media(max-width:560px){
+ .grid{grid-template-columns:1fr;gap:30px}
+ .mast h1{font-size:clamp(48px,15vw,72px)}
+ .card-media{aspect-ratio:4/3}
+ .tool-in{gap:10px}
+ .search{min-width:0;flex:1}
+ .filters{order:3;width:100%;margin-top:2px}
+ .view{display:none}
+ .reel{grid-template-columns:1fr 1fr}
+ .reel a:nth-child(n+3){display:none}
+ .stats{gap:26px}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div class="top">
+      <a href="index.html" class="logo"><span class="mk">C</span>The Collection</a>
+      <div class="meta"><span>50 independent stores</span><span>Est. 2026</span><span>Self-contained HTML</span></div>
+    </div>
+    <div class="mast-in">
+      <p class="eyebrow">Fifty landing pages, no shared template</p>
+      <h1>An index of<br><em>well-made</em><br>shops.</h1>
+      <div class="mast-bottom">
+        <p>Fifty e-commerce concepts across fashion, technology, beauty, home, food, sport and culture. Each is a single HTML file with its own brand, layout system, palette and type pairing. Open any page and it works on its own.</p>
+        <div class="stats">
+          <div><b>50</b><small>Landing pages</small></div>
+          <div><b>13</b><small>Layout systems</small></div>
+          <div><b>37</b><small>Typefaces</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="reel" aria-hidden="true">
+    <a href="01-luxury-fashion.html" tabindex="-1"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=500&q=80" alt=""></a><a href="19-luxury-skincare.html" tabindex="-1"><img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=500&q=80" alt=""></a><a href="05-luxury-watches.html" tabindex="-1"><img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=500&q=80" alt=""></a><a href="30-premium-coffee.html" tabindex="-1"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=500&q=80" alt=""></a><a href="45-art-collectibles.html" tabindex="-1"><img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=500&q=80" alt=""></a><a href="09-sunglasses-eyewear.html" tabindex="-1"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=500&q=80" alt=""></a>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap tool-in">
+    <div class="filters" role="group" aria-label="Filter by department"><button class="chip on" data-filter="all">All 50 <span>50</span></button><button class="chip" data-filter="Fashion">Fashion <span>13</span></button><button class="chip" data-filter="Tech">Tech <span>8</span></button><button class="chip" data-filter="Beauty">Beauty <span>5</span></button><button class="chip" data-filter="Home">Home <span>7</span></button><button class="chip" data-filter="Food">Food <span>5</span></button><button class="chip" data-filter="Sport">Sport <span>4</span></button><button class="chip" data-filter="Pets">Pets <span>1</span></button><button class="chip" data-filter="Culture">Culture <span>3</span></button><button class="chip" data-filter="Auto">Auto <span>1</span></button><button class="chip" data-filter="Travel">Travel <span>1</span></button><button class="chip" data-filter="Lifestyle">Lifestyle <span>2</span></button></div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg><span class="sr">Search</span><input type="search" placeholder="Search brands, categories…" id="q"></label>
+      <div class="view" role="group" aria-label="View mode"><button class="on" data-view="grid" aria-label="Grid view"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></button><button data-view="list" aria-label="List view"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+    </div>
+  </div>
+</div>
+
+<main class="collection">
+  <div class="wrap">
+    <div class="count"><span><b id="num">50</b> pages shown</span><span>Sorted by collection number · All pages open in the same tab</span></div>
+    <div class="grid" id="grid">
+      <article class="card" data-dept="Fashion" data-search="maison velour luxury fashion fashion clothes that outlive the season. hand-finished tailoring in undyed wool and sandwashed silk, cut by four hands in a small atelier on the rue de turenne. forty pieces a season, made to be worn for forty years." style="--a:#7A2E2E;--ai:#FBF8F2;--s:#E4DACB;--k:#1B1A17;--b:#F1ECE3">
+  <a class="card-media" href="01-luxury-fashion.html" aria-label="Open Maison Velour landing page">
+    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80" alt="Maison Velour — Luxury Fashion" loading="lazy">
+    <span class="card-no">01</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Luxury Fashion</span></div>
+    <h2><a href="01-luxury-fashion.html">Maison Velour</a></h2>
+    <p>Hand-finished tailoring in undyed wool and sandwashed silk, cut by four hands in a small atelier on the Rue de Turenne.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F1ECE3"></i><i style="background:#1B1A17"></i><i style="background:#7A2E2E"></i><i style="background:#E4DACB"></i></span>
+      <span class="type">Cormorant Garamond / Jost</span>
+      <span class="layout">split</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="concrete riot streetwear fashion no soft edges. heavyweight fleece, deadstock nylon and hardware that survives a kreuzberg winter. made in runs of 120, numbered on the label. when it&#x27;s gone, it&#x27;s gone." style="--a:#C6FF3D;--ai:#101010;--s:#1C1C1A;--k:#F2F0EA;--b:#111110">
+  <a class="card-media" href="02-streetwear.html" aria-label="Open Concrete Riot landing page">
+    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80" alt="Concrete Riot — Streetwear" loading="lazy">
+    <span class="card-no">02</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Streetwear</span></div>
+    <h2><a href="02-streetwear.html">Concrete Riot</a></h2>
+    <p>Heavyweight fleece, deadstock nylon and hardware that survives a Kreuzberg winter.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#111110"></i><i style="background:#F2F0EA"></i><i style="background:#C6FF3D"></i><i style="background:#1C1C1A"></i></span>
+      <span class="type">Anton / Roboto Condensed</span>
+      <span class="layout">typewall</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="form &amp; fold minimalist clothing fashion a quieter way to get dressed. eleven pieces. one palette. linen, merino and organic cotton designed to be worn together, in any order, for years. no seasons, no markdowns, no decisions before coffee." style="--a:#3E4A3A;--ai:#F6F4EF;--s:#E6E3D9;--k:#23241F;--b:#F6F4EF">
+  <a class="card-media" href="03-minimalist-clothing.html" aria-label="Open Form &amp; Fold landing page">
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80" alt="Form &amp; Fold — Minimalist Clothing" loading="lazy">
+    <span class="card-no">03</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Minimalist Clothing</span></div>
+    <h2><a href="03-minimalist-clothing.html">Form &amp; Fold</a></h2>
+    <p>Eleven pieces.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F6F4EF"></i><i style="background:#23241F"></i><i style="background:#3E4A3A"></i><i style="background:#E6E3D9"></i></span>
+      <span class="type">Instrument Serif / DM Sans</span>
+      <span class="layout">centered</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="stride sneakers fashion light is the point. the s/lab 04 weighs 184 grams and returns 82% of the energy you put into it. built with marathoners over two years of tuesday-morning loops, for the 5am miles nobody sees." style="--a:#FF5C2B;--ai:#0C0C0F;--s:#17171B;--k:#F7F5F0;--b:#0C0C0F">
+  <a class="card-media" href="04-sneakers.html" aria-label="Open STRIDE landing page">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="STRIDE — Sneakers" loading="lazy">
+    <span class="card-no">04</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Sneakers</span></div>
+    <h2><a href="04-sneakers.html">STRIDE</a></h2>
+    <p>The S/Lab 04 weighs 184 grams and returns 82% of the energy you put into it.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#0C0C0F"></i><i style="background:#F7F5F0"></i><i style="background:#FF5C2B"></i><i style="background:#17171B"></i></span>
+      <span class="type">Syne / Manrope</span>
+      <span class="layout">cinematic</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="meridian &amp; co. luxury watches fashion time, kept properly. mechanical watches assembled in a two-room workshop above lake geneva. fifty-one pieces a year, each with its own service book and the name of the watchmaker who regulated it." style="--a:#A98548;--ai:#191B1C;--s:#E3DCCB;--k:#191B1C;--b:#F3EFE6">
+  <a class="card-media" href="05-luxury-watches.html" aria-label="Open Meridian &amp; Co. landing page">
+    <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=80" alt="Meridian &amp; Co. — Luxury Watches" loading="lazy">
+    <span class="card-no">05</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Luxury Watches</span></div>
+    <h2><a href="05-luxury-watches.html">Meridian &amp; Co.</a></h2>
+    <p>Mechanical watches assembled in a two-room workshop above Lake Geneva.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F3EFE6"></i><i style="background:#191B1C"></i><i style="background:#A98548"></i><i style="background:#E3DCCB"></i></span>
+      <span class="type">Bodoni Moda / Karla</span>
+      <span class="layout">boutique</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="aurélie jewelry &amp; accessories fashion kept close, worn often. recycled 18k gold, hand-set stones and clasps you can work with one hand. pieces made for a tuesday, not just a wedding. engraving is free because names belong on things." style="--a:#A85C4B;--ai:#FFF9F5;--s:#EEDFD6;--k:#2B211F;--b:#F8F1EC">
+  <a class="card-media" href="06-jewelry-accessories.html" aria-label="Open Aurélie landing page">
+    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80" alt="Aurélie — Jewelry &amp; Accessories" loading="lazy">
+    <span class="card-no">06</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Jewelry &amp; Accessories</span></div>
+    <h2><a href="06-jewelry-accessories.html">Aurélie</a></h2>
+    <p>Recycled 18k gold, hand-set stones and clasps you can work with one hand.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F8F1EC"></i><i style="background:#2B211F"></i><i style="background:#A85C4B"></i><i style="background:#EEDFD6"></i></span>
+      <span class="type">Italiana / Mulish</span>
+      <span class="layout">pedestal</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="hide &amp; grain handbags &amp; leather goods fashion the bag your grandchildren will argue over. full-grain tuscan hide, cut and saddle-stitched by hand. no lining to fray, no logo to date it — only the patina you put there, and a workshop that will repair it for as long as you own it." style="--a:#C97B4A;--ai:#241610;--s:#3A281D;--k:#F3E7D6;--b:#2A1C14">
+  <a class="card-media" href="07-handbags-leather-goods.html" aria-label="Open Hide &amp; Grain landing page">
+    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80" alt="Hide &amp; Grain — Handbags &amp; Leather Goods" loading="lazy">
+    <span class="card-no">07</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Handbags &amp; Leather Goods</span></div>
+    <h2><a href="07-handbags-leather-goods.html">Hide &amp; Grain</a></h2>
+    <p>Full-grain Tuscan hide, cut and saddle-stitched by hand.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#2A1C14"></i><i style="background:#F3E7D6"></i><i style="background:#C97B4A"></i><i style="background:#3A281D"></i></span>
+      <span class="type">Fraunces / Figtree</span>
+      <span class="layout">fullbleed</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="apex athletic sportswear &amp; activewear fashion sweat harder. recover faster. seamless knits, four-way stretch and a fit that stays put through the last rep. made for people who train on tuesdays too, when nobody is watching and the gym is empty." style="--a:#D9531E;--ai:#F2F0E9;--s:#E3E0D2;--k:#14150F;--b:#F2F0E9">
+  <a class="card-media" href="08-sportswear-activewear.html" aria-label="Open Apex Athletic landing page">
+    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80" alt="Apex Athletic — Sportswear &amp; Activewear" loading="lazy">
+    <span class="card-no">08</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Sportswear &amp; Activewear</span></div>
+    <h2><a href="08-sportswear-activewear.html">Apex Athletic</a></h2>
+    <p>Seamless knits, four-way stretch and a fit that stays put through the last rep.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F2F0E9"></i><i style="background:#14150F"></i><i style="background:#D9531E"></i><i style="background:#E3E0D2"></i></span>
+      <span class="type">Archivo Black / Archivo</span>
+      <span class="layout">duotone</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="noir optique sunglasses &amp; eyewear fashion look less. see more. acetate frames cut in jura, lenses ground in morez. eleven shapes with names you&#x27;ll forget and a fit you won&#x27;t. try them for thirty days; if they slide, send them back." style="--a:#1F3A5F;--ai:#F5F3EE;--s:#D8D5CD;--k:#111111;--b:#E9E7E2">
+  <a class="card-media" href="09-sunglasses-eyewear.html" aria-label="Open Noir Optique landing page">
+    <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=80" alt="Noir Optique — Sunglasses &amp; Eyewear" loading="lazy">
+    <span class="card-no">09</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Sunglasses &amp; Eyewear</span></div>
+    <h2><a href="09-sunglasses-eyewear.html">Noir Optique</a></h2>
+    <p>Acetate frames cut in Jura, lenses ground in Morez.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#E9E7E2"></i><i style="background:#111111"></i><i style="background:#1F3A5F"></i><i style="background:#D8D5CD"></i></span>
+      <span class="type">Tenor Sans / Jost</span>
+      <span class="layout">editorial</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="little wild children&#x27;s clothing fashion mud is part of the outfit. play-proof cotton, reinforced knees and colours that survive the wash. designed in bristol for children who don&#x27;t sit still, and tested by a focus group with very strong opinions." style="--a:#F26B4E;--ai:#2A2A24;--s:#FFE4C9;--k:#2A2A24;--b:#FFF6E9">
+  <a class="card-media" href="10-childrens-clothing.html" aria-label="Open Little Wild landing page">
+    <img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&w=900&q=80" alt="Little Wild — Children&#x27;s Clothing" loading="lazy">
+    <span class="card-no">10</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Children&#x27;s Clothing</span></div>
+    <h2><a href="10-childrens-clothing.html">Little Wild</a></h2>
+    <p>Play-proof cotton, reinforced knees and colours that survive the wash.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#FFF6E9"></i><i style="background:#2A2A24"></i><i style="background:#F26B4E"></i><i style="background:#FFE4C9"></i></span>
+      <span class="type">Yeseva One / Nunito Sans</span>
+      <span class="layout">collage</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Tech" data-search="lumen mobile smartphones tech your phone, finally quieter. a 6.3-inch phone with a week of standby, a camera that understands dusk, and an operating system that ships with zero preinstalled junk. designed to be kept for six years, not eighteen months." style="--a:#7C9CFF;--ai:#0B0C10;--s:#16181F;--k:#F5F4F0;--b:#0B0C10">
+  <a class="card-media" href="11-smartphones.html" aria-label="Open Lumen Mobile landing page">
+    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=80" alt="Lumen Mobile — Smartphones" loading="lazy">
+    <span class="card-no">11</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Tech</span><span class="dot" aria-hidden="true"></span><span>Smartphones</span></div>
+    <h2><a href="11-smartphones.html">Lumen Mobile</a></h2>
+    <p>A 6.3-inch phone with a week of standby, a camera that understands dusk, and an operating system that ships with zero preinstalled junk.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#0B0C10"></i><i style="background:#F5F4F0"></i><i style="background:#7C9CFF"></i><i style="background:#16181F"></i></span>
+      <span class="type">Space Grotesk / Inter</span>
+      <span class="layout">split</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Tech" data-search="rekt labs gaming accessories tech built for the last round. an 8,000hz polling mouse at 54 grams, a hall-effect keyboard and a headset that doesn&#x27;t compress your skull at hour four. tuned with players, not focus groups." style="--a:#B44BFF;--ai:#0A0A0F;--s:#16121F;--k:#EDEDF2;--b:#0A0A0F">
+  <a class="card-media" href="12-gaming-accessories.html" aria-label="Open Rekt Labs landing page">
+    <img src="https://images.unsplash.com/photo-1580327344181-c1163234e5a0?auto=format&fit=crop&w=900&q=80" alt="Rekt Labs — Gaming Accessories" loading="lazy">
+    <span class="card-no">12</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Tech</span><span class="dot" aria-hidden="true"></span><span>Gaming Accessories</span></div>
+    <h2><a href="12-gaming-accessories.html">Rekt Labs</a></h2>
+    <p>An 8,000Hz polling mouse at 54 grams, a hall-effect keyboard and a headset that doesn&#x27;t compress your skull at hour four.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#0A0A0F"></i><i style="background:#EDEDF2"></i><i style="background:#B44BFF"></i><i style="background:#16121F"></i></span>
+      <span class="type">Chakra Petch / Rajdhani</span>
+      <span class="layout">typewall</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Tech" data-search="northsink pc hardware tech every frame, accounted for. cramped bays, honest thermals and components tested at 35°c ambient. configure a machine that stays quiet under load — and see the full bill of materials before you buy." style="--a:#49E0B1;--ai:#101318;--s:#161B22;--k:#E8EDF2;--b:#101318">
+  <a class="card-media" href="13-pc-hardware.html" aria-label="Open Northsink landing page">
+    <img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=900&q=80" alt="Northsink — PC Hardware" loading="lazy">
+    <span class="card-no">13</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Tech</span><span class="dot" aria-hidden="true"></span><span>PC Hardware</span></div>
+    <h2><a href="13-pc-hardware.html">Northsink</a></h2>
+    <p>Cramped bays, honest thermals and components tested at 35°C ambient.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#101318"></i><i style="background:#E8EDF2"></i><i style="background:#49E0B1"></i><i style="background:#161B22"></i></span>
+      <span class="type">Sora / IBM Plex Sans</span>
+      <span class="layout">bento</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Tech" data-search="volt &amp; co. consumer electronics tech small tools. long lives. repairable speakers, radios and chargers with standard screws, published schematics and replacement parts that ship for a decade. buy once, fix forever." style="--a:#B4532A;--ai:#1A1A16;--s:#E5DFD0;--k:#1A1A16;--b:#F4F1E8">
+  <a class="card-media" href="14-consumer-electronics.html" aria-label="Open Volt &amp; Co. landing page">
+    <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=900&q=80" alt="Volt &amp; Co. — Consumer Electronics" loading="lazy">
+    <span class="card-no">14</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Tech</span><span class="dot" aria-hidden="true"></span><span>Consumer Electronics</span></div>
+    <h2><a href="14-consumer-electronics.html">Volt &amp; Co.</a></h2>
+    <p>Repairable speakers, radios and chargers with standard screws, published schematics and replacement parts that ship for a decade.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F4F1E8"></i><i style="background:#1A1A16"></i><i style="background:#B4532A"></i><i style="background:#E5DFD0"></i></span>
+      <span class="type">Bricolage Grotesque / Karla</span>
+      <span class="layout">editorial</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Tech" data-search="hearth smart home tech set it once. forget it exists. sensors that learn your routines, switches that work without wi-fi, and a hub that runs locally. no subscription, no cloud account, no app you have to open every day." style="--a:#3F6B4F;--ai:#F0EDE6;--s:#E2DDD0;--k:#1F2420;--b:#F0EDE6">
+  <a class="card-media" href="15-smart-home.html" aria-label="Open Hearth landing page">
+    <img src="https://images.unsplash.com/photo-1543512214-318c7553f230?auto=format&fit=crop&w=900&q=80" alt="Hearth — Smart Home" loading="lazy">
+    <span class="card-no">15</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Tech</span><span class="dot" aria-hidden="true"></span><span>Smart Home</span></div>
+    <h2><a href="15-smart-home.html">Hearth</a></h2>
+    <p>Sensors that learn your routines, switches that work without Wi-Fi, and a hub that runs locally.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F0EDE6"></i><i style="background:#1F2420"></i><i style="background:#3F6B4F"></i><i style="background:#E2DDD0"></i></span>
+      <span class="type">Newsreader / Public Sans</span>
+      <span class="layout">bento</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Tech" data-search="field notes audio audio &amp; headphones tech hear the room in the recording. open-back headphones tuned by a mastering engineer, with replaceable pads, cables and drivers. made in small runs in sheffield for people who listen to whole albums." style="--a:#D9A25F;--ai:#171512;--s:#231F1A;--k:#F2ECE1;--b:#171512">
+  <a class="card-media" href="16-audio-headphones.html" aria-label="Open Field Notes Audio landing page">
+    <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=900&q=80" alt="Field Notes Audio — Audio &amp; Headphones" loading="lazy">
+    <span class="card-no">16</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Tech</span><span class="dot" aria-hidden="true"></span><span>Audio &amp; Headphones</span></div>
+    <h2><a href="16-audio-headphones.html">Field Notes Audio</a></h2>
+    <p>Open-back headphones tuned by a mastering engineer, with replaceable pads, cables and drivers.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#171512"></i><i style="background:#F2ECE1"></i><i style="background:#D9A25F"></i><i style="background:#231F1A"></i></span>
+      <span class="type">Marcellus / Jost</span>
+      <span class="layout">cinematic</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Tech" data-search="halide works cameras &amp; photography tech the camera that slows you down. a 40mm fixed-lens rangefinder with a mechanical shutter, a real aperture ring and a battery that lasts 800 frames. one focal length. fewer decisions. better photographs." style="--a:#8A3B2E;--ai:#F7F4EC;--s:#DFD9CC;--k:#1C1C19;--b:#EDEAE3">
+  <a class="card-media" href="17-cameras-photography.html" aria-label="Open Halide Works landing page">
+    <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80" alt="Halide Works — Cameras &amp; Photography" loading="lazy">
+    <span class="card-no">17</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Tech</span><span class="dot" aria-hidden="true"></span><span>Cameras &amp; Photography</span></div>
+    <h2><a href="17-cameras-photography.html">Halide Works</a></h2>
+    <p>A 40mm fixed-lens rangefinder with a mechanical shutter, a real aperture ring and a battery that lasts 800 frames.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#EDEAE3"></i><i style="background:#1C1C19"></i><i style="background:#8A3B2E"></i><i style="background:#DFD9CC"></i></span>
+      <span class="type">Cormorant Infant / Karla</span>
+      <span class="layout">split</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Tech" data-search="lattice laptops &amp; computers tech built to be opened. a 14-inch laptop with a socketed cpu, two m.2 slots and a battery you can replace with a phillips head. 18-hour battery, 1.2kg, and a service manual that isn&#x27;t a secret." style="--a:#2457D6;--ai:#FFFFFF;--s:#E1E2DC;--k:#15171A;--b:#F1F1EE">
+  <a class="card-media" href="18-laptops-computers.html" aria-label="Open Lattice landing page">
+    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80" alt="Lattice — Laptops &amp; Computers" loading="lazy">
+    <span class="card-no">18</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Tech</span><span class="dot" aria-hidden="true"></span><span>Laptops &amp; Computers</span></div>
+    <h2><a href="18-laptops-computers.html">Lattice</a></h2>
+    <p>A 14-inch laptop with a socketed CPU, two M.2 slots and a battery you can replace with a Phillips head.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F1F1EE"></i><i style="background:#15171A"></i><i style="background:#2457D6"></i><i style="background:#E1E2DC"></i></span>
+      <span class="type">Familjen Grotesk / Inter</span>
+      <span class="layout">centered</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Beauty" data-search="serein luxury skincare beauty skin, after the noise stops. nine products, each with fewer than eleven ingredients. cold-pressed oils, fermented minerals and no fragrance to hide behind. formulated for barrier repair, not for the shelfie." style="--a:#8C7452;--ai:#26241F;--s:#E2DACB;--k:#26241F;--b:#EFEAE1">
+  <a class="card-media" href="19-luxury-skincare.html" aria-label="Open Serein landing page">
+    <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=80" alt="Serein — Luxury Skincare" loading="lazy">
+    <span class="card-no">19</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Beauty</span><span class="dot" aria-hidden="true"></span><span>Luxury Skincare</span></div>
+    <h2><a href="19-luxury-skincare.html">Serein</a></h2>
+    <p>Nine products, each with fewer than eleven ingredients.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#EFEAE1"></i><i style="background:#26241F"></i><i style="background:#8C7452"></i><i style="background:#E2DACB"></i></span>
+      <span class="type">Gilda Display / Karla</span>
+      <span class="layout">boutique</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Beauty" data-search="muse colour makeup &amp; cosmetics beauty your face. not a filter. forty shades that actually match, refillable compacts and pigment that wears through a long day. try a sample set first — we&#x27;ll credit it toward your first full size." style="--a:#C2415A;--ai:#FFF8F5;--s:#F6DCDD;--k:#2A1E22;--b:#FBF1EE">
+  <a class="card-media" href="20-makeup-cosmetics.html" aria-label="Open Muse Colour landing page">
+    <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=900&q=80" alt="Muse Colour — Makeup &amp; Cosmetics" loading="lazy">
+    <span class="card-no">20</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Beauty</span><span class="dot" aria-hidden="true"></span><span>Makeup &amp; Cosmetics</span></div>
+    <h2><a href="20-makeup-cosmetics.html">Muse Colour</a></h2>
+    <p>Forty shades that actually match, refillable compacts and pigment that wears through a long day.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#FBF1EE"></i><i style="background:#2A1E22"></i><i style="background:#C2415A"></i><i style="background:#F6DCDD"></i></span>
+      <span class="type">Playfair Display / Figtree</span>
+      <span class="layout">collage</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Beauty" data-search="osmanthe perfume &amp; fragrance beauty a scent that stays in the room. extrait de parfum at 28% concentration, built around osmanthus absolute and iris from florence. six scents, no flankers, no limited editions. samples first, always." style="--a:#C99A5B;--ai:#1A1410;--s:#2A211A;--k:#F4EBDD;--b:#1A1410">
+  <a class="card-media" href="21-perfume-fragrance.html" aria-label="Open Osmanthe landing page">
+    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80" alt="Osmanthe — Perfume &amp; Fragrance" loading="lazy">
+    <span class="card-no">21</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Beauty</span><span class="dot" aria-hidden="true"></span><span>Perfume &amp; Fragrance</span></div>
+    <h2><a href="21-perfume-fragrance.html">Osmanthe</a></h2>
+    <p>Extrait de parfum at 28% concentration, built around osmanthus absolute and Iris from Florence.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#1A1410"></i><i style="background:#F4EBDD"></i><i style="background:#C99A5B"></i><i style="background:#2A211A"></i></span>
+      <span class="type">Bodoni Moda / Jost</span>
+      <span class="layout">cinematic</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Beauty" data-search="root &amp; reed haircare beauty good hair starts at the root. sulfate-free cleansers, a scalp serum with actual clinical data, and refill pouches that cut plastic by 80%. for hair that&#x27;s fine, thick, curly, coily or currently annoyed with you." style="--a:#5C7345;--ai:#1E241C;--s:#DDE4D2;--k:#1E241C;--b:#EDF0E6">
+  <a class="card-media" href="22-haircare.html" aria-label="Open Root &amp; Reed landing page">
+    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80" alt="Root &amp; Reed — Haircare" loading="lazy">
+    <span class="card-no">22</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Beauty</span><span class="dot" aria-hidden="true"></span><span>Haircare</span></div>
+    <h2><a href="22-haircare.html">Root &amp; Reed</a></h2>
+    <p>Sulfate-free cleansers, a scalp serum with actual clinical data, and refill pouches that cut plastic by 80%.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#EDF0E6"></i><i style="background:#1E241C"></i><i style="background:#5C7345"></i><i style="background:#DDE4D2"></i></span>
+      <span class="type">Cormorant Garamond / DM Sans</span>
+      <span class="layout">split</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Beauty" data-search="wilder botanics organic beauty beauty grown, not formulated. balms, cleansers and body oils made from herbs grown on our somerset farm. cosmos-certified, palm-free, and packed in returnable glass. every batch lists the field it came from." style="--a:#6B7C3A;--ai:#24291D;--s:#E4E0C9;--k:#24291D;--b:#F3EFDF">
+  <a class="card-media" href="23-organic-beauty.html" aria-label="Open Wilder Botanics landing page">
+    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=900&q=80" alt="Wilder Botanics — Organic Beauty" loading="lazy">
+    <span class="card-no">23</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Beauty</span><span class="dot" aria-hidden="true"></span><span>Organic Beauty</span></div>
+    <h2><a href="23-organic-beauty.html">Wilder Botanics</a></h2>
+    <p>Balms, cleansers and body oils made from herbs grown on our Somerset farm.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F3EFDF"></i><i style="background:#24291D"></i><i style="background:#6B7C3A"></i><i style="background:#E4E0C9"></i></span>
+      <span class="type">Fraunces / Karla</span>
+      <span class="layout">editorial</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Home" data-search="atelier norr premium furniture home furniture for the next thirty years. solid oak, wool from gotland and joinery that doesn&#x27;t rely on glue. made to order in a swedish workshop, with a ten-week lead time and a twenty-five-year guarantee." style="--a:#8A5A3B;--ai:#22211D;--s:#E2DACB;--k:#22211D;--b:#EFEBE2">
+  <a class="card-media" href="24-premium-furniture.html" aria-label="Open Atelier Norr landing page">
+    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Atelier Norr — Premium Furniture" loading="lazy">
+    <span class="card-no">24</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Home</span><span class="dot" aria-hidden="true"></span><span>Premium Furniture</span></div>
+    <h2><a href="24-premium-furniture.html">Atelier Norr</a></h2>
+    <p>Solid oak, wool from Gotland and joinery that doesn&#x27;t rely on glue.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#EFEBE2"></i><i style="background:#22211D"></i><i style="background:#8A5A3B"></i><i style="background:#E2DACB"></i></span>
+      <span class="type">Prata / Karla</span>
+      <span class="layout">split</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Home" data-search="objets &amp; air interior decoration home small things. big atmosphere. vases, trays and textiles chosen for how they sit in a room rather than how they photograph. sourced from eleven studios across europe and japan, restocked only when the maker has time." style="--a:#B0673A;--ai:#26221C;--s:#EBE1D1;--k:#26221C;--b:#F6F1E7">
+  <a class="card-media" href="25-interior-decoration.html" aria-label="Open Objets &amp; Air landing page">
+    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80" alt="Objets &amp; Air — Interior Decoration" loading="lazy">
+    <span class="card-no">25</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Home</span><span class="dot" aria-hidden="true"></span><span>Interior Decoration</span></div>
+    <h2><a href="25-interior-decoration.html">Objets &amp; Air</a></h2>
+    <p>Vases, trays and textiles chosen for how they sit in a room rather than how they photograph.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F6F1E7"></i><i style="background:#26221C"></i><i style="background:#B0673A"></i><i style="background:#EBE1D1"></i></span>
+      <span class="type">Italiana / Mulish</span>
+      <span class="layout">collage</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Home" data-search="lumen atelier home lighting home light you can live under. pendants, sconces and portable lamps with dim-to-warm leds, replaceable drivers and no app required. light at 2200k in the evening, 3000k when you need to see." style="--a:#A8682F;--ai:#1B1B18;--s:#E3DACB;--k:#1B1B18;--b:#F1EDE4">
+  <a class="card-media" href="26-home-lighting.html" aria-label="Open Lumen Atelier landing page">
+    <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80" alt="Lumen Atelier — Home Lighting" loading="lazy">
+    <span class="card-no">26</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Home</span><span class="dot" aria-hidden="true"></span><span>Home Lighting</span></div>
+    <h2><a href="26-home-lighting.html">Lumen Atelier</a></h2>
+    <p>Pendants, sconces and portable lamps with dim-to-warm LEDs, replaceable drivers and no app required.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F1EDE4"></i><i style="background:#1B1B18"></i><i style="background:#A8682F"></i><i style="background:#E3DACB"></i></span>
+      <span class="type">Spectral / Jost</span>
+      <span class="layout">bento</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Home" data-search="copper &amp; ash kitchenware home tools that earn their drawer space. carbon steel, copper and hardwood, made by workshops that have been at it for generations. season it once, use it daily, hand it down. no non-stick coating to flake." style="--a:#C98A4B;--ai:#2B211B;--s:#3A2D24;--k:#F2E8DA;--b:#2B211B">
+  <a class="card-media" href="27-kitchenware.html" aria-label="Open Copper &amp; Ash landing page">
+    <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="Copper &amp; Ash — Kitchenware" loading="lazy">
+    <span class="card-no">27</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Home</span><span class="dot" aria-hidden="true"></span><span>Kitchenware</span></div>
+    <h2><a href="27-kitchenware.html">Copper &amp; Ash</a></h2>
+    <p>Carbon steel, copper and hardwood, made by workshops that have been at it for generations.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#2B211B"></i><i style="background:#F2E8DA"></i><i style="background:#C98A4B"></i><i style="background:#3A2D24"></i></span>
+      <span class="type">Fraunces / Figtree</span>
+      <span class="layout">split</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Home" data-search="linen &amp; loom bedding &amp; textiles home sleep in something that breathes. stonewashed french flax linen that gets softer for a decade, in eleven colours dyed to match a real bedroom. try one pillowcase first; we&#x27;ll take it back if you don&#x27;t sleep better." style="--a:#7C8474;--ai:#28241F;--s:#E8E1D5;--k:#28241F;--b:#F4F0E8">
+  <a class="card-media" href="28-bedding-textiles.html" aria-label="Open Linen &amp; Loom landing page">
+    <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=80" alt="Linen &amp; Loom — Bedding &amp; Textiles" loading="lazy">
+    <span class="card-no">28</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Home</span><span class="dot" aria-hidden="true"></span><span>Bedding &amp; Textiles</span></div>
+    <h2><a href="28-bedding-textiles.html">Linen &amp; Loom</a></h2>
+    <p>Stonewashed French flax linen that gets softer for a decade, in eleven colours dyed to match a real bedroom.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F4F0E8"></i><i style="background:#28241F"></i><i style="background:#7C8474"></i><i style="background:#E8E1D5"></i></span>
+      <span class="type">Cormorant Garamond / Mulish</span>
+      <span class="layout">centered</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Home" data-search="quiet machine home appliances home a dishwasher you can actually fix. standard parts, published error codes and a repair manual in the box. 42db, a-rated, and a control board that costs $60 rather than $400." style="--a:#2F6FB0;--ai:#FFFFFF;--s:#DEE2E6;--k:#14171A;--b:#EEF0F2">
+  <a class="card-media" href="29-home-appliances.html" aria-label="Open Quiet Machine landing page">
+    <img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=900&q=80" alt="Quiet Machine — Home Appliances" loading="lazy">
+    <span class="card-no">29</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Home</span><span class="dot" aria-hidden="true"></span><span>Home Appliances</span></div>
+    <h2><a href="29-home-appliances.html">Quiet Machine</a></h2>
+    <p>Standard parts, published error codes and a repair manual in the box.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#EEF0F2"></i><i style="background:#14171A"></i><i style="background:#2F6FB0"></i><i style="background:#DEE2E6"></i></span>
+      <span class="type">Archivo / Inter</span>
+      <span class="layout">duotone</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Food" data-search="roast &amp; ridge premium coffee food roasted for thursday, not for shelves. single-origin coffee roasted to order and shipped within 48 hours, with the roast date stamped on the bag. twelve farms, direct relationships, and a subscription you can pause from a text." style="--a:#C68B4E;--ai:#1B1510;--s:#2A2118;--k:#F3E8D6;--b:#1B1510">
+  <a class="card-media" href="30-premium-coffee.html" aria-label="Open Roast &amp; Ridge landing page">
+    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=80" alt="Roast &amp; Ridge — Premium Coffee" loading="lazy">
+    <span class="card-no">30</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Food</span><span class="dot" aria-hidden="true"></span><span>Premium Coffee</span></div>
+    <h2><a href="30-premium-coffee.html">Roast &amp; Ridge</a></h2>
+    <p>Single-origin coffee roasted to order and shipped within 48 hours, with the roast date stamped on the bag.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#1B1510"></i><i style="background:#F3E8D6"></i><i style="background:#C68B4E"></i><i style="background:#2A2118"></i></span>
+      <span class="type">Fraunces / Figtree</span>
+      <span class="layout">cinematic</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Food" data-search="marrow &amp; bean artisan chocolate food chocolate with a harvest. single-estate cacao, stone-ground for 72 hours and tempered by hand. nine bars, each labelled with the farm, the ferment and the year. nothing added except cane sugar and a little sea salt." style="--a:#C2703E;--ai:#2A1A15;--s:#3A261D;--k:#F4E6D6;--b:#2A1A15">
+  <a class="card-media" href="31-artisan-chocolate.html" aria-label="Open Marrow &amp; Bean landing page">
+    <img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=900&q=80" alt="Marrow &amp; Bean — Artisan Chocolate" loading="lazy">
+    <span class="card-no">31</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Food</span><span class="dot" aria-hidden="true"></span><span>Artisan Chocolate</span></div>
+    <h2><a href="31-artisan-chocolate.html">Marrow &amp; Bean</a></h2>
+    <p>Single-estate cacao, stone-ground for 72 hours and tempered by hand.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#2A1A15"></i><i style="background:#F4E6D6"></i><i style="background:#C2703E"></i><i style="background:#3A261D"></i></span>
+      <span class="type">Playfair Display / Karla</span>
+      <span class="layout">split</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Food" data-search="field day organic food food the week, in a box. seasonal organic vegetables from farms within 60 miles, packed the morning they&#x27;re picked. skip a week, swap an item or pause entirely — the box should fit your life, not the other way around." style="--a:#5B7A34;--ai:#FFFFFF;--s:#E0E4CE;--k:#20261A;--b:#F1F2E6">
+  <a class="card-media" href="32-organic-food.html" aria-label="Open Field Day landing page">
+    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80" alt="Field Day — Organic Food" loading="lazy">
+    <span class="card-no">32</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Food</span><span class="dot" aria-hidden="true"></span><span>Organic Food</span></div>
+    <h2><a href="32-organic-food.html">Field Day</a></h2>
+    <p>Seasonal organic vegetables from farms within 60 miles, packed the morning they&#x27;re picked.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F1F2E6"></i><i style="background:#20261A"></i><i style="background:#5B7A34"></i><i style="background:#E0E4CE"></i></span>
+      <span class="type">Newsreader / DM Sans</span>
+      <span class="layout">bento</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Food" data-search="stillwater tea premium tea food one garden. one pick. one pot. spring-picked leaves from eleven gardens in taiwan, japan and assam, shipped within six weeks of harvest. loose leaf only, with the garden and pick date on the tin." style="--a:#4A6B57;--ai:#1D241F;--s:#DDE2D8;--k:#1D241F;--b:#EEF0E9">
+  <a class="card-media" href="33-premium-tea.html" aria-label="Open Stillwater Tea landing page">
+    <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=80" alt="Stillwater Tea — Premium Tea" loading="lazy">
+    <span class="card-no">33</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Food</span><span class="dot" aria-hidden="true"></span><span>Premium Tea</span></div>
+    <h2><a href="33-premium-tea.html">Stillwater Tea</a></h2>
+    <p>Spring-picked leaves from eleven gardens in Taiwan, Japan and Assam, shipped within six weeks of harvest.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#EEF0E9"></i><i style="background:#1D241F"></i><i style="background:#4A6B57"></i><i style="background:#DDE2D8"></i></span>
+      <span class="type">Marcellus / Jost</span>
+      <span class="layout">editorial</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Food" data-search="crunch lab healthy snacks food snack like you mean it. roasted chickpeas, seed clusters and fruit leather with 8g of protein and no mystery syrups. portioned for a desk drawer, not a party bowl. build a mixed case and save." style="--a:#E0702A;--ai:#2A2114;--s:#FFE3BA;--k:#2A2114;--b:#FFF3DF">
+  <a class="card-media" href="34-healthy-snacks.html" aria-label="Open Crunch Lab landing page">
+    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80" alt="Crunch Lab — Healthy Snacks" loading="lazy">
+    <span class="card-no">34</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Food</span><span class="dot" aria-hidden="true"></span><span>Healthy Snacks</span></div>
+    <h2><a href="34-healthy-snacks.html">Crunch Lab</a></h2>
+    <p>Roasted chickpeas, seed clusters and fruit leather with 8g of protein and no mystery syrups.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#FFF3DF"></i><i style="background:#2A2114"></i><i style="background:#E0702A"></i><i style="background:#FFE3BA"></i></span>
+      <span class="type">Bricolage Grotesque / Nunito Sans</span>
+      <span class="layout">collage</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Sport" data-search="iron &amp; oak fitness equipment sport buy it once. lift it forever. racks, bars and plates welded in ohio, powder-coated for a garage, and rated far beyond what you&#x27;ll ever load. free shipping on orders over $500, and a lifetime frame warranty." style="--a:#C9632B;--ai:#1C1B19;--s:#292722;--k:#F1EDE3;--b:#1C1B19">
+  <a class="card-media" href="35-fitness-equipment.html" aria-label="Open Iron &amp; Oak landing page">
+    <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=900&q=80" alt="Iron &amp; Oak — Fitness Equipment" loading="lazy">
+    <span class="card-no">35</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Sport</span><span class="dot" aria-hidden="true"></span><span>Fitness Equipment</span></div>
+    <h2><a href="35-fitness-equipment.html">Iron &amp; Oak</a></h2>
+    <p>Racks, bars and plates welded in Ohio, powder-coated for a garage, and rated far beyond what you&#x27;ll ever load.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#1C1B19"></i><i style="background:#F1EDE3"></i><i style="background:#C9632B"></i><i style="background:#292722"></i></span>
+      <span class="type">Archivo Black / Archivo</span>
+      <span class="layout">fullbleed</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Sport" data-search="northbound outdoor adventure sport pack less. go further. layered shells, 40-litre packs and shelters built for weather that changes its mind. field-tested for a full season in patagonia before anything gets a product page." style="--a:#E2A33B;--ai:#101A1C;--s:#182528;--k:#EDF2EF;--b:#101A1C">
+  <a class="card-media" href="36-outdoor-adventure.html" aria-label="Open Northbound landing page">
+    <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=900&q=80" alt="Northbound — Outdoor Adventure" loading="lazy">
+    <span class="card-no">36</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Sport</span><span class="dot" aria-hidden="true"></span><span>Outdoor Adventure</span></div>
+    <h2><a href="36-outdoor-adventure.html">Northbound</a></h2>
+    <p>Layered shells, 40-litre packs and shelters built for weather that changes its mind.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#101A1C"></i><i style="background:#EDF2EF"></i><i style="background:#E2A33B"></i><i style="background:#182528"></i></span>
+      <span class="type">Bebas Neue / Public Sans</span>
+      <span class="layout">cinematic</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Sport" data-search="cadence works cycling equipment sport climb lighter. descend braver. carbon wheels, a 7.2kg frameset and kit cut for long days in the saddle. designed with riders who race, tested on roads that punish equipment. demo a wheel for 30 days." style="--a:#D2462F;--ai:#F4F2EB;--s:#E5E1D6;--k:#15181A;--b:#F4F2EB">
+  <a class="card-media" href="37-cycling-equipment.html" aria-label="Open Cadence Works landing page">
+    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=900&q=80" alt="Cadence Works — Cycling Equipment" loading="lazy">
+    <span class="card-no">37</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Sport</span><span class="dot" aria-hidden="true"></span><span>Cycling Equipment</span></div>
+    <h2><a href="37-cycling-equipment.html">Cadence Works</a></h2>
+    <p>Carbon wheels, a 7.2kg frameset and kit cut for long days in the saddle.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F4F2EB"></i><i style="background:#15181A"></i><i style="background:#D2462F"></i><i style="background:#E5E1D6"></i></span>
+      <span class="type">Syne / Manrope</span>
+      <span class="layout">split</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Sport" data-search="ember &amp; pine camping equipment sport a better night outside. canvas tents, down quilts and a fire pit that packs into a tote. built for car camping and long weekends, not summit pushes. set up in under ten minutes, in the rain, without swearing." style="--a:#B45E32;--ai:#20251C;--s:#E1E3D2;--k:#20251C;--b:#EEF0E4">
+  <a class="card-media" href="38-camping-equipment.html" aria-label="Open Ember &amp; Pine landing page">
+    <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=80" alt="Ember &amp; Pine — Camping Equipment" loading="lazy">
+    <span class="card-no">38</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Sport</span><span class="dot" aria-hidden="true"></span><span>Camping Equipment</span></div>
+    <h2><a href="38-camping-equipment.html">Ember &amp; Pine</a></h2>
+    <p>Canvas tents, down quilts and a fire pit that packs into a tote.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#EEF0E4"></i><i style="background:#20251C"></i><i style="background:#B45E32"></i><i style="background:#E1E3D2"></i></span>
+      <span class="type">Fraunces / Figtree</span>
+      <span class="layout">bento</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Pets" data-search="good boy supply pet products pets built for the walk, not the photo. harnesses that don&#x27;t rub, leads with a hand loop that actually helps, and beds that survive a wash at 60°c. tested by a rotating cast of very different dogs." style="--a:#3F6E8C;--ai:#2B241E;--s:#FFE6CC;--k:#2B241E;--b:#FFF4E7">
+  <a class="card-media" href="39-pet-products.html" aria-label="Open Good Boy Supply landing page">
+    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=900&q=80" alt="Good Boy Supply — Pet Products" loading="lazy">
+    <span class="card-no">39</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Pets</span><span class="dot" aria-hidden="true"></span><span>Pet Products</span></div>
+    <h2><a href="39-pet-products.html">Good Boy Supply</a></h2>
+    <p>Harnesses that don&#x27;t rub, leads with a hand loop that actually helps, and beds that survive a wash at 60°C.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#FFF4E7"></i><i style="background:#2B241E"></i><i style="background:#3F6E8C"></i><i style="background:#FFE6CC"></i></span>
+      <span class="type">Yeseva One / Nunito Sans</span>
+      <span class="layout">collage</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Culture" data-search="margin &amp; rule books &amp; stationery culture paper that makes you want to write. notebooks with paper that takes fountain ink, pencils that sharpen without splintering, and books chosen by booksellers rather than algorithms. free monogramming on every notebook." style="--a:#8B3A2F;--ai:#20201C;--s:#E5E0D3;--k:#20201C;--b:#F2EFE7">
+  <a class="card-media" href="40-books-stationery.html" aria-label="Open Margin &amp; Rule landing page">
+    <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=900&q=80" alt="Margin &amp; Rule — Books &amp; Stationery" loading="lazy">
+    <span class="card-no">40</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Culture</span><span class="dot" aria-hidden="true"></span><span>Books &amp; Stationery</span></div>
+    <h2><a href="40-books-stationery.html">Margin &amp; Rule</a></h2>
+    <p>Notebooks with paper that takes fountain ink, pencils that sharpen without splintering, and books chosen by booksellers rather than algorithms.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F2EFE7"></i><i style="background:#20201C"></i><i style="background:#8B3A2F"></i><i style="background:#E5E0D3"></i></span>
+      <span class="type">Cormorant Garamond / Karla</span>
+      <span class="layout">editorial</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Auto" data-search="autobahn supply automotive accessories auto the details that make the car. microfibre that actually absorbs, ceramic coatings that cure in an hour, and cabin accessories designed to disappear. for people who keep a car longer than the finance term." style="--a:#C8A24B;--ai:#111315;--s:#1A1E22;--k:#EDEFF2;--b:#111315">
+  <a class="card-media" href="41-automotive-accessories.html" aria-label="Open Autobahn Supply landing page">
+    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80" alt="Autobahn Supply — Automotive Accessories" loading="lazy">
+    <span class="card-no">41</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Auto</span><span class="dot" aria-hidden="true"></span><span>Automotive Accessories</span></div>
+    <h2><a href="41-automotive-accessories.html">Autobahn Supply</a></h2>
+    <p>Microfibre that actually absorbs, ceramic coatings that cure in an hour, and cabin accessories designed to disappear.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#111315"></i><i style="background:#EDEFF2"></i><i style="background:#C8A24B"></i><i style="background:#1A1E22"></i></span>
+      <span class="type">Space Grotesk / IBM Plex Sans</span>
+      <span class="layout">split</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Home" data-search="terra kind plants &amp; gardening home plants that come with a routine. field-grown houseplants, matched to your light and schedule, delivered with a care card and a six-month guarantee. if it dies of natural causes, we replace it once, no questions." style="--a:#456C3F;--ai:#1F2A1C;--s:#DCE5D3;--k:#1F2A1C;--b:#EDF1E6">
+  <a class="card-media" href="42-plant-gardening.html" aria-label="Open Terra Kind landing page">
+    <img src="https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=900&q=80" alt="Terra Kind — Plants &amp; Gardening" loading="lazy">
+    <span class="card-no">42</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Home</span><span class="dot" aria-hidden="true"></span><span>Plants &amp; Gardening</span></div>
+    <h2><a href="42-plant-gardening.html">Terra Kind</a></h2>
+    <p>Field-grown houseplants, matched to your light and schedule, delivered with a care card and a six-month guarantee.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#EDF1E6"></i><i style="background:#1F2A1C"></i><i style="background:#456C3F"></i><i style="background:#DCE5D3"></i></span>
+      <span class="type">Fraunces / DM Sans</span>
+      <span class="layout">collage</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Travel" data-search="wayfare travel accessories travel pack once. travel for weeks. a 38-litre carry-on that opens flat, cubes that compress and a dopp kit that doesn&#x27;t leak at altitude. designed with people who live out of a bag for a month at a time." style="--a:#8A5B36;--ai:#1D1E1B;--s:#E0D9CB;--k:#1D1E1B;--b:#EEE9E0">
+  <a class="card-media" href="43-travel-accessories.html" aria-label="Open Wayfare landing page">
+    <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80" alt="Wayfare — Travel Accessories" loading="lazy">
+    <span class="card-no">43</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Travel</span><span class="dot" aria-hidden="true"></span><span>Travel Accessories</span></div>
+    <h2><a href="43-travel-accessories.html">Wayfare</a></h2>
+    <p>A 38-litre carry-on that opens flat, cubes that compress and a dopp kit that doesn&#x27;t leak at altitude.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#EEE9E0"></i><i style="background:#1D1E1B"></i><i style="background:#8A5B36"></i><i style="background:#E0D9CB"></i></span>
+      <span class="type">Libre Caslon Display / Karla</span>
+      <span class="layout">split</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Culture" data-search="resonance musical instruments culture an instrument that wants to be played. hand-wound pickups, a neck set by a luthier and a setup done before shipping. guitars, basses and a small line of amps built for players who record at home and play out on fridays." style="--a:#D08B3E;--ai:#20160F;--s:#2E2116;--k:#F2E6D4;--b:#20160F">
+  <a class="card-media" href="44-musical-instruments.html" aria-label="Open Resonance landing page">
+    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=80" alt="Resonance — Musical Instruments" loading="lazy">
+    <span class="card-no">44</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Culture</span><span class="dot" aria-hidden="true"></span><span>Musical Instruments</span></div>
+    <h2><a href="44-musical-instruments.html">Resonance</a></h2>
+    <p>Hand-wound pickups, a neck set by a luthier and a setup done before shipping.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#20160F"></i><i style="background:#F2E6D4"></i><i style="background:#D08B3E"></i><i style="background:#2E2116"></i></span>
+      <span class="type">Marcellus / Jost</span>
+      <span class="layout">fullbleed</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Culture" data-search="edition nine art &amp; collectibles culture art for the wall you actually have. signed limited editions from emerging artists, printed on cotton rag and priced from $90. editioned, numbered and shipped flat. no gallery markup, no waiting list." style="--a:#6B5B95;--ai:#1E1E1B;--s:#E3DFD4;--k:#1E1E1B;--b:#F0EDE6">
+  <a class="card-media" href="45-art-collectibles.html" aria-label="Open Edition Nine landing page">
+    <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=900&q=80" alt="Edition Nine — Art &amp; Collectibles" loading="lazy">
+    <span class="card-no">45</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Culture</span><span class="dot" aria-hidden="true"></span><span>Art &amp; Collectibles</span></div>
+    <h2><a href="45-art-collectibles.html">Edition Nine</a></h2>
+    <p>Signed limited editions from emerging artists, printed on cotton rag and priced from $90.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F0EDE6"></i><i style="background:#1E1E1B"></i><i style="background:#6B5B95"></i><i style="background:#E3DFD4"></i></span>
+      <span class="type">Gilda Display / Mulish</span>
+      <span class="layout">boutique</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="second hand luxury watch marketplace fashion provenance, not just polish. every watch authenticated by a watchmaker, serviced if needed, and sold with its history. two-year mechanical warranty on every listing. no stock photos, ever." style="--a:#B49A5E;--ai:#0E1412;--s:#17201D;--k:#EDEFE8;--b:#0E1412">
+  <a class="card-media" href="46-luxury-watch-marketplace.html" aria-label="Open Second Hand landing page">
+    <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80" alt="Second Hand — Luxury Watch Marketplace" loading="lazy">
+    <span class="card-no">46</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Luxury Watch Marketplace</span></div>
+    <h2><a href="46-luxury-watch-marketplace.html">Second Hand</a></h2>
+    <p>Every watch authenticated by a watchmaker, serviced if needed, and sold with its history.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#0E1412"></i><i style="background:#EDEFE8"></i><i style="background:#B49A5E"></i><i style="background:#17201D"></i></span>
+      <span class="type">Bodoni Moda / Karla</span>
+      <span class="layout">bento</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="sole index sneaker marketplace fashion every pair, checked twice. new and used sneakers authenticated by hand, with measurements, condition notes and real photos of the exact pair. prices tracked against the market so you know what&#x27;s fair." style="--a:#E8FF4F;--ai:#101010;--s:#1A1A1A;--k:#F4F3EF;--b:#101010">
+  <a class="card-media" href="47-sneaker-marketplace.html" aria-label="Open Sole Index landing page">
+    <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=900&q=80" alt="Sole Index — Sneaker Marketplace" loading="lazy">
+    <span class="card-no">47</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Sneaker Marketplace</span></div>
+    <h2><a href="47-sneaker-marketplace.html">Sole Index</a></h2>
+    <p>New and used sneakers authenticated by hand, with measurements, condition notes and real photos of the exact pair.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#101010"></i><i style="background:#F4F3EF"></i><i style="background:#E8FF4F"></i><i style="background:#1A1A1A"></i></span>
+      <span class="type">Anton / Roboto Condensed</span>
+      <span class="layout">typewall</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Fashion" data-search="second season sustainable fashion fashion wear it again. and again. and again. new garments made from rescued fibres, plus a repair and resale service for the clothes you already own. every piece lists its fibre origin and its expected lifespan. take-back is free, forever." style="--a:#7A8B4F;--ai:#1F241D;--s:#E2E0D1;--k:#1F241D;--b:#F1EEE4">
+  <a class="card-media" href="48-sustainable-fashion.html" aria-label="Open Second Season landing page">
+    <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=900&q=80" alt="Second Season — Sustainable Fashion" loading="lazy">
+    <span class="card-no">48</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Fashion</span><span class="dot" aria-hidden="true"></span><span>Sustainable Fashion</span></div>
+    <h2><a href="48-sustainable-fashion.html">Second Season</a></h2>
+    <p>New garments made from rescued fibres, plus a repair and resale service for the clothes you already own.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F1EEE4"></i><i style="background:#1F241D"></i><i style="background:#7A8B4F"></i><i style="background:#E2E0D1"></i></span>
+      <span class="type">Instrument Serif / DM Sans</span>
+      <span class="layout">editorial</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Lifestyle" data-search="curio subscription box lifestyle one box. five things worth keeping. five small-batch objects each month — a coffee, a tool, a print, a snack, something to read. sourced by one person, packed by two, and skippable whenever you like. no filler, ever." style="--a:#D14F3D;--ai:#231E17;--s:#FFE6CB;--k:#231E17;--b:#FFF6E7">
+  <a class="card-media" href="49-subscription-box.html" aria-label="Open Curio landing page">
+    <img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format&fit=crop&w=900&q=80" alt="Curio — Subscription Box" loading="lazy">
+    <span class="card-no">49</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Lifestyle</span><span class="dot" aria-hidden="true"></span><span>Subscription Box</span></div>
+    <h2><a href="49-subscription-box.html">Curio</a></h2>
+    <p>Five small-batch objects each month — a coffee, a tool, a print, a snack, something to read.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#FFF6E7"></i><i style="background:#231E17"></i><i style="background:#D14F3D"></i><i style="background:#FFE6CB"></i></span>
+      <span class="type">Yeseva One / Nunito Sans</span>
+      <span class="layout">collage</span>
+    </div>
+  </div>
+</article><article class="card" data-dept="Lifestyle" data-search="assembly lifestyle marketplace lifestyle one place for the well-made. two hundred independent makers, one checkout, and a curation standard that rejects more than it accepts. every seller is visited, every category has a house edit, and returns go to a real person." style="--a:#3E5C4B;--ai:#1C1E1B;--s:#E4E2D6;--k:#1C1E1B;--b:#F3F0E8">
+  <a class="card-media" href="50-lifestyle-marketplace.html" aria-label="Open Assembly landing page">
+    <img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=900&q=80" alt="Assembly — Lifestyle Marketplace" loading="lazy">
+    <span class="card-no">50</span>
+    <span class="card-open">View page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></span>
+  </a>
+  <div class="card-body">
+    <div class="card-meta"><span>Lifestyle</span><span class="dot" aria-hidden="true"></span><span>Lifestyle Marketplace</span></div>
+    <h2><a href="50-lifestyle-marketplace.html">Assembly</a></h2>
+    <p>Two hundred independent makers, one checkout, and a curation standard that rejects more than it accepts.</p>
+    <div class="card-foot">
+      <span class="pal"><i style="background:#F3F0E8"></i><i style="background:#1C1E1B"></i><i style="background:#3E5C4B"></i><i style="background:#E4E2D6"></i></span>
+      <span class="type">Newsreader / Public Sans</span>
+      <span class="layout">bento</span>
+    </div>
+  </div>
+</article>
+    </div>
+    <div class="empty" id="empty"><b>Nothing matched that.</b><p>Try a different word, or clear the filters to see all fifty.</p></div>
+    <div class="note"><span>Every page is a standalone HTML file</span><span>Embedded CSS &amp; JavaScript · No build step</span></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a href="index.html" class="logo" style="color:#E9E2D2"><span class="mk">C</span>The Collection</a><p>Fifty shops, each built as one complete HTML document. Photography is loaded from Unsplash; everything else lives inside the page.</p></div>
+      <div><h4>Start here</h4><ul><li><a href="01-luxury-fashion.html">Maison Velour — Luxury Fashion</a></li><li><a href="04-sneakers.html">STRIDE — Sneakers</a></li><li><a href="19-luxury-skincare.html">Serein — Luxury Skincare</a></li><li><a href="30-premium-coffee.html">Roast &amp; Ridge — Premium Coffee</a></li></ul></div>
+      <div><h4>Departments</h4><ul><li><a href="#" data-jump="Fashion">Fashion</a></li><li><a href="#" data-jump="Tech">Tech</a></li><li><a href="#" data-jump="Beauty">Beauty</a></li><li><a href="#" data-jump="Home">Home</a></li><li><a href="#" data-jump="Food">Food</a></li></ul></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 The Collection</span><span>Built with HTML, CSS and JavaScript only</span><span>50 / 50 pages</span></div>
+    <div class="foot-word" aria-hidden="true">THE COLLECTION</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var grid=document.getElementById('grid'),q=document.getElementById('q'),num=document.getElementById('num'),empty=document.getElementById('empty');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var active='all';
+  function apply(){
+    var term=(q.value||'').trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var okD=active==='all'||c.getAttribute('data-dept')===active;
+      var okQ=!term||c.getAttribute('data-search').indexOf(term)>-1;
+      var show=okD&&okQ;
+      c.style.display=show?'':'none';
+      if(show){shown++;c.style.animation='none';void c.offsetWidth;c.style.animation='';}
+    });
+    num.textContent=String(shown);
+    empty.classList.toggle('show',shown===0);
+  }
+  document.querySelectorAll('.chip').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');active=b.getAttribute('data-filter');apply();
+    });
+  });
+  q.addEventListener('input',apply);
+  document.querySelectorAll('[data-view]').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('[data-view]').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');
+      grid.classList.toggle('list',b.getAttribute('data-view')==='list');
+    });
+  });
+  document.querySelectorAll('[data-jump]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      var d=a.getAttribute('data-jump');
+      var chip=Array.prototype.slice.call(document.querySelectorAll('.chip')).filter(function(c){return c.getAttribute('data-filter')===d})[0];
+      if(chip)chip.click();
+      window.scrollTo({top:document.querySelector('.collection').offsetTop-70,behavior:'smooth'});
+    });
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='/'){e.preventDefault();q.focus()}});
+})();
+</script>
+</body>
+</html>
